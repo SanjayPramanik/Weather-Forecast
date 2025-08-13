@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather Forecast</title>
+  <link rel="stylesheet" href="main.css" />
+</head>
+
+<body>
+A.I Vth(3rd year) <br>
+WEB TECH Project <br>
+Sanjay Pramanik(2301331529010) <br>
+Vatsalla Singh(2201331520207) </br>
+  <div class="app-wrap">
+
+    <header>
+      <div class="search-bar">
+        <label for="citySearch" class="visually-hidden">Weather Forecast</label>
+        <input type="text" class="search-box" placeholder="Search for City..." />
+        <button class="search-btn" id="searchBtn">
+          <img src="sec.webp" alt="Search" />
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="current-weather">
+        <div class="city">city,country</div>
+        <div class="temperature">temp<span>°C</span></div>
+        <div class="description">description</div>
+      </section>
+
+      <section class="weather-details">
+        <div class="air-quality">Air Quality Index: <span>**</span></div>
+        <div class="wind">Wind: km/h</div>
+        <div class="visibility">Visibility: km</div>
+        <div class="barometer">Barometer: mb</div>
+        <div class="feels-like">Feels Like: C</div>
+      </section>
+
+      <section class="daily-forecast">
+        <div class="daily-item">
+          <div class="day">day1</div>
+          <div class="temp"></div>
+          <div class="description"></div>
+        </div>
+        <div class="daily-item">
+          <div class="day">day2</div>
+          <div class="temp"></div>
+          <div class="description"></div>
+        </div>
+        <div class="daily-item">
+          <div class="day">day3</div>
+          <div class="temp"></div>
+          <div class="description"></div>
+        </div>
+        <div class="daily-item">
+          <div class="day">day4</div>
+          <div class="temp"></div>
+          <div class="description"></div>
+        </div>
+        <div class="daily-item">
+          <div class="day">day5</div>
+          <div class="temp"></div>
+          <div class="description"></div>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+
+</html>
